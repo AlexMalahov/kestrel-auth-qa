@@ -1,0 +1,5 @@
+[project]
+name = "kestrel-auth-qa"
+version = "0.1.0"
+description = "QA project for TASK-5439 — Kestrel auth service"
+requires-python = ">=3.11"
